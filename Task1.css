@@ -1,0 +1,134 @@
+body {
+    margin: 0;
+    padding: 20px;
+    background-color: #edf4f2;
+    color: #333333;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 25px;
+    background-color: white;
+    border: 1px solid #dce8e4;
+    border-radius: 10px;
+}
+
+h1 {
+    color: #245c50;
+    text-align: center;
+}
+
+.introduction {
+    text-align: center;
+}
+
+.profile-photo {
+    display: block;
+    width: 220px;
+    height: 140px;
+    margin: 20px auto;
+    object-fit: cover;
+    border: 3px solid #a9cdbf;
+    border-radius: 8px;
+}
+
+h2 {
+    margin-top: 25px;
+    padding-bottom: 5px;
+    border-bottom: 2px solid #dce8e4;
+    color: #245c50;
+}
+
+ol {
+    padding: 15px 15px 15px 40px;
+    background-color: #f3f8f6;
+    border-left: 4px solid #75a997;
+}
+
+li {
+    margin: 8px 0;
+}
+
+table {
+    width: 100%;
+    margin: 12px 0;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 8px;
+    border: 1px solid #aebdb7;
+    text-align: left;
+}
+
+th {
+    background-color: #e4efea;
+    color: #245c50;
+}
+
+caption {
+    margin: 6px;
+    color: #666666;
+}
+
+a {
+    color: #347466;
+}
+
+a:hover {
+    color: #1f4d43;
+    text-decoration: underline;
+}
+
+.spotify-link {
+    display: inline-block;
+    padding: 8px 12px;
+    border-radius: 5px;
+    background-color: #1b8050;
+    color: white;
+    text-decoration: none;
+}
+
+.spotify-link:hover {
+    background-color: #14663f;
+}
+
+.social-link {
+    text-decoration: none;
+}
+
+.social-link:hover {
+    text-decoration: underline;
+}
+
+.social-icon {
+    display: inline-block;
+    width: 24px;
+    height: 24px;
+    margin-right: 5px;
+    border-radius: 50%;
+    background-color: #dceee7;
+    color: #245c50;
+    font-size: 12px;
+    font-weight: bold;
+    line-height: 24px;
+    text-align: center;
+}
+
+.linkedin-icon {
+    background-color: #2867a5;
+    color: white;
+}
+
+@media (max-width: 500px) {
+    body {
+        padding: 10px;
+    }
+
+    .container {
+        padding: 18px;
+    }
+}
